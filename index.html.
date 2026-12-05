@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Video Prompt Organizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>🎬 AI Video Prompt Organizer</h1>
+    <p>Organize your AI video prompts in one place.</p>
+
+    <form id="prompt-form">
+      <input id="prompt-title" placeholder="Prompt title" required>
+      <textarea id="prompt-text" placeholder="Write your video prompt..." required></textarea>
+      <button type="submit">Save Prompt</button>
+    </form>
+
+    <h2>My Library</h2>
+    <div id="prompt-list"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
